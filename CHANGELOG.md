@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1
+
+- Built with Go 1.27.5, which is now the lowest Go version the module accepts. The API and the events sent are unchanged.
+
 ## 0.6.0
 
 - Breaking: `ObserveStreamOptions` takes `UsageAccumulator` instead of `ExtractUsage`, and `MaxBufferedChunks` is removed. Stream usage is now folded chunk by chunk, so streams longer than 256 chunks keep the usage, id, and model of their first chunks (Anthropic input and cache tokens).

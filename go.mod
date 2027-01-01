@@ -1,3 +1,3 @@
 module github.com/cloptima/llm-observability-go
 
-go 1.27.3
+go 1.27.5
